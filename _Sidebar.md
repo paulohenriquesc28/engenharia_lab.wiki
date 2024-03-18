@@ -3,7 +3,7 @@
 1. [**Jornada do usuário**]()<br>
 3. [**Arquitetura 4 + 1**]()<br>
 3.1 [**Cenários de Negócio - Diagrama de Casos de Uso + Estórias do Usuário**](https://github.com/paulohenriquesc28/engenharia_lab/wiki/Cen%C3%A1rios-de-Neg%C3%B3cio-%E2%80%90-Diagrama-de-Casos-de-Uso---Est%C3%B3rias-do-Usu%C3%A1rio)<br>
-3.2 [**Visão Lógia - Diagrama de Classes de Dominio e Diagrama de Estados**]()<br>
+3.2 [**Visão Lógica - Diagrama de Classes de Dominio e Diagrama de Estados**]()<br>
 3.3 [**Visão de Processos - Diagrama de Sequencia, Diagrama de Comunicação, Diagrama de Atividades**]()<br>
 3.4 [**Visão de Desenvolvimento - Diagrama de Pacotes e Diagrama de Componentes**]()<br>
 3.5 [**Visão Física - Diagrama de Deployment**]()<br>
