@@ -1,0 +1,1 @@
+Visão Lógia - Diagrama de Classes de Dominio e Diagrama de Estados
