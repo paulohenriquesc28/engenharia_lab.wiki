@@ -1,6 +1,6 @@
 ## Escolha a sua página:
 
-1. [**Jornada do usuário**]()<br>
+1. [**Jornada do usuário**](https://github.com/paulohenriquesc28/engenharia_lab/wiki/Jornada-do-Usu%C3%A1rio)<br>
 3. [**Arquitetura 4 + 1**](https://github.com/paulohenriquesc28/engenharia_lab/wiki/Arquitetura-4---1)<br>
 3.1 [**Cenários de Negócio - Diagrama de Casos de Uso + Estórias do Usuário**](https://github.com/paulohenriquesc28/engenharia_lab/wiki/Cen%C3%A1rios-de-Neg%C3%B3cio-%E2%80%90-Diagrama-de-Casos-de-Uso---Est%C3%B3rias-do-Usu%C3%A1rio)<br>
 3.2 [**Visão Lógica - Diagrama de Classes de Dominio e Diagrama de Estados**](https://github.com/paulohenriquesc28/engenharia_lab/wiki/Vis%C3%A3o-L%C3%B3gica-%E2%80%90-Diagrama-de-Classes-de-Dominio-e-Diagrama-de-Estados)<br>
