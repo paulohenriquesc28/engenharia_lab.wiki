@@ -14,3 +14,14 @@ Visão de Desenvolvimento - Diagrama de Pacotes e Diagrama de Componentes
 
 
 # Diagrama de Componentes
+![image](https://github.com/paulohenriquesc28/engenharia_lab/assets/83346303/da0dc801-e25b-4e47-bb0e-9f16af7d5d21)
+
+* Aplicativo Web: Plataforma interativa para monitoramento, análise e relatórios sobre energia e condições ambientais em edifícios, com alertas em tempo real.
+
+* Servidor de Aplicação: Responsável pelo processamento de requisições, lógica de negócios e integração de serviços para garantir a eficiência do aplicativo web.
+
+* Banco de Dados Relacional: Armazena e gerencia dados coletados pelos sensores IoT, garantindo segurança e integridade para análises sobre energia e condições ambientais.
+
+* Serviço de Monitoramento:Utiliza sensores IoT para coletar dados em tempo real sobre energia e condições ambientais, essenciais para decisões de eficiência energética e conforto.
+
+
