@@ -1,5 +1,5 @@
 ### Monitoramento remoto de temperatura e umidade por GPS.
-## Link do miro: https://miro.com/app/board/uXjVNl_pArU=/ 
+## Link do miro: https://miro.com/app/board/uXjVNl_pArU=/?share_link_id=779799978034
 
 <ul>
 <li>
