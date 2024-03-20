@@ -1,7 +1,8 @@
-# Diagrama de Pacotes
-![image](https://github.com/paulohenriquesc28/engenharia_lab/assets/83346303/a18590f1-06fa-48ac-a753-9d7cdd10ad6d)
+<h3>Diagrama de Pacotes:</h3>
+<img src="https://github.com/paulohenriquesc28/engenharia_lab/blob/main/diagramas/diagrama-pacotes.png">
+<hr>
 
-## Descrição do diagrama de pacotes:
+<h3>Descrição do diagrama de pacotes:</h3>
 
 * Interface do Usuário: Componentes de interação direta com o usuário para visualização e configuração do sistema.
 * Módulo de Coleta de Dados: Encarregado da captura e processamento de informações ambientais e de energia.
@@ -10,9 +11,9 @@
 * Módulo de Alerta e Controle: Gera alertas e permite o controle de dispositivos para otimizar a eficiência energética.
 * Banco de Dados: Armazena e gerencia os dados coletados para acesso e consulta futura.
 
-
-# Diagrama de Componentes
-![image](https://github.com/paulohenriquesc28/engenharia_lab/assets/83346303/da0dc801-e25b-4e47-bb0e-9f16af7d5d21)
+<hr>
+<h3>Diagrama de Componentes:</h3>
+<img src="https://github.com/paulohenriquesc28/engenharia_lab/blob/main/diagramas/diagrama-componentes.png">
 
 * Aplicativo Web: Plataforma interativa para monitoramento, análise e relatórios sobre energia e condições ambientais em edifícios, com alertas em tempo real.
 
