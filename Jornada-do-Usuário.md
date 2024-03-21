@@ -18,7 +18,7 @@ O projeto visa melhorar a eficiência energética e o conforto ambiental em edif
 
 
 ## Cenário de negócio - Arquiteta:
-* 	A FAZER
+* 	EM ATUALIZACAO
 	
 ## Pessoas e Entidades:
 #### Pessoas:
