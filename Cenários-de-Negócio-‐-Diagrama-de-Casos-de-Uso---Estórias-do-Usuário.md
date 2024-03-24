@@ -4,3 +4,5 @@
 
 <h3>Diagrama de Caso de Uso</h3>
 <img src="https://github.com/paulohenriquesc28/engenharia_lab/blob/main/diagramas/diagrama-casos-de-uso.png" title="Diagrama de Caso de Uso](https://github.com/paulohenriquesc28/engenharia_lab/blob/main/diagramas/diagrama-casos-de-uso.png)" alt="O Diagrama de Caso de Uso do projeto.">
+
+<!-- ![image](https://github.com/paulohenriquesc28/engenharia_lab/assets/83346303/133a44a9-ba23-4b80-8f54-5adf7c33704c) -->
