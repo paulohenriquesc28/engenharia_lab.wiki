@@ -1,20 +1,17 @@
 <h3>Estória do usuário:</h3>
 <p>Como dona de casa preocupada com a qualidade da água que utilizo em meu lar, desejo monitorar constantemente a condição da água armazenada na caixa d'água, para garantir que minha família tenha acesso a água potável e segura.</p>
 
-### Pré-condições: Sou proprietária de uma residência com uma caixa d'água instalada.
+### Pré-condições: Sou proprietária de uma residência com uma caixa d'água instalada e coloquei o sensor na minha caixa d'água.
 
-### Passo 1: Colocar sensor na caixa d'água
+### Passo 1: Habilitação do Sensor para Proprietário da Caixa De àgua
+Após colocar o sensor, autentico-me na aplicação de monitoramento de água utilizando minhas credenciais de usuário.
 
-*  Como dona de casa, desejo instalar um sensor na minha caixa d'água para monitorar a qualidade da água.
-### Passo 2: Autenticar na aplicação
-
-* Após instalar o sensor, autentico-me na aplicação de monitoramento de água utilizando minhas credenciais de usuário.
-###  Passo 3: Verificar a qualidade da água na aplicação
+###  Passo 2: Verificar a qualidade da água na aplicação
 
 * Ao acessar a aplicação, visualizo os dados atualizados sobre a qualidade da água armazenada na minha caixa d'água, incluindo pH, turbidez e outros parâmetros relevantes.
-### Passo 4: Receber alerta caso precisar fazer alguma ação na caixa d'água
+### Passo 3: Receber alerta caso precisar fazer alguma ação na caixa d'água
 
-* Configuro alertas na aplicação para receber notificações em tempo real caso seja necessário realizar alguma ação na caixa d'água, como limpeza ou troca do filtro.
+* Configuro na aplicação os meios para receber o alerta (email, telefone) caso seja necessário realizar alguma ação na caixa d'água, como limpeza ou troca do filtro.
 
 ### Pós-condições: 
 * Estou constantemente ciente da qualidade da água na minha residência e tomo medidas proativas para garantir que minha família tenha acesso a água limpa e segura.</p>
