@@ -1,5 +1,6 @@
-### Monitoramento remoto de temperatura e umidade por GPS.
-## Link do miro: https://miro.com/app/board/uXjVNl_pArU=/?share_link_id=779799978034
+## AQUA 2.0
+### Link do Miro: https://miro.com/app/board/uXjVNl_pArU=/?share_link_id=779799978034
+### Link do Backlog: https://dev.azure.com/10276914/Aqua%202.0
 
 <ul>
 <li>
