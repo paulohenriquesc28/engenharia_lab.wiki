@@ -16,9 +16,6 @@ Análise de Correlação para Eficiência Energética em Edifícios
 ## Descrição do tema:
 O projeto visa melhorar a eficiência energética e o conforto ambiental em edifícios por meio da análise de correlação entre variáveis como temperatura, umidade, hora do dia e uso de energia elétrica. Ao identificar padrões e relações entre esses dados, buscamos otimizar sistemas de climatização, reduzir custos operacionais e minimizar o impacto ambiental, beneficiando profissionais da área de arquitetura e sustentabilidade, bem como proprietários e gestores de edifícios.
 
-
-## Cenário de negócio - Arquiteta:
-* 	EM ATUALIZACAO
 	
 ## Pessoas e Entidades:
 #### Pessoas:
