@@ -19,6 +19,6 @@ Após colocar o sensor, autentico-me na aplicação de monitoramento de água ut
 <hr>
 
 <h3>Diagrama de Caso de Uso</h3>
-<!-- <img src="https://github.com/paulohenriquesc28/engenharia_lab/blob/main/diagramas/diagrama-casos-de-uso.png" title="Diagrama de Caso de Uso](https://github.com/paulohenriquesc28/engenharia_lab/blob/main/diagramas/diagrama-casos-de-uso.png)" alt="O Diagrama de Caso de Uso do projeto."> -->
+<!-- <img src="https://github.com/paulohenriquesc28/engenharia_lab/blob/main/Diagrama%20de%20Caso%20de%20Uso.png" title="Diagrama de Caso de Uso](https://github.com/paulohenriquesc28/engenharia_lab/blob/main/Diagrama%20de%20Caso%20de%20Uso.png)" alt="O Diagrama de Caso de Uso do projeto."> -->
 
- ![image](https://github.com/paulohenriquesc28/engenharia_lab/assets/83346303/d9a5bff3-7158-4f30-9ace-6770ff392c75)
+ ![image](https://github.com/paulohenriquesc28/engenharia_lab/blob/main/Diagrama%20de%20Caso%20de%20Uso.png)
