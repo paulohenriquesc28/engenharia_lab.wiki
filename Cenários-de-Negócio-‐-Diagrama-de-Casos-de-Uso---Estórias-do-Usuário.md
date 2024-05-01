@@ -9,7 +9,7 @@ Após colocar o sensor, autentico-me na aplicação de monitoramento de água ut
 ###  Passo 2: Verificar a qualidade da água na aplicação
 
 * Ao acessar a aplicação, visualizo os dados atualizados sobre a qualidade da água armazenada na minha caixa d'água, incluindo pH, turbidez e outros parâmetros relevantes.
-### Passo 3: Receber alerta caso precisar fazer alguma ação na caixa d'água
+### Passo 3: Configurar alerta caso precisar fazer alguma ação na caixa d'água
 
 * Configuro na aplicação os meios para receber o alerta (email, telefone) caso seja necessário realizar alguma ação na caixa d'água, como limpeza ou troca do filtro.
 
