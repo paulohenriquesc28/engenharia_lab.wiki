@@ -4,9 +4,10 @@
 
 <h3>Diagrama de Sequência:</h3>
 
-![image](https://github.com/paulohenriquesc28/engenharia_lab/assets/83346303/5f24b312-cd0d-4605-850a-4439cbaf743e)
+![image](https://github.com/paulohenriquesc28/engenharia_lab/blob/main/Capturar.PNG)
 
-<!-- <img src="https://github.com/paulohenriquesc28/engenharia_lab/blob/main/diagramas/diagrama-classes-de-dominio.png" title="Diagrama de Sequencia](https://github.com/paulohenriquesc28/engenharia_lab/blob/main/diagramas/diagrama-classes-de-dominio.png)" alt="O Diagrama de Caso de Uso do projeto."> --> 
+
+<!-- <img src="https://github.com/paulohenriquesc28/engenharia_lab/blob/main/Capturar.PNG" title="Diagrama de Sequencia](https://github.com/paulohenriquesc28/engenharia_lab/blob/main/Capturar.PNG)" alt="O Diagrama de Caso de Uso do projeto."> --> 
 
 <hr>
 <h3>Diagrama de estados:</h3>
