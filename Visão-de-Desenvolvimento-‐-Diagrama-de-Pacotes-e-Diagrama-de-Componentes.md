@@ -1,8 +1,8 @@
 <h3>Diagrama de Pacotes:</h3>
 
-![image](https://github.com/paulohenriquesc28/engenharia_lab/blob/main/diagrama_pacotes.png)
+![image](https://github.com/paulohenriquesc28/engenharia_lab/blob/main/diagrama_pacotes2.png)
 
-<!-- <img src="https://github.com/paulohenriquesc28/engenharia_lab/blob/main/diagrama_pacotes.png"> --> 
+<!-- <img src="https://github.com/paulohenriquesc28/engenharia_lab/blob/main/diagrama_pacotes2.png"> --> 
 <hr>
 
 <h3>Diagrama de Componentes:</h3>
