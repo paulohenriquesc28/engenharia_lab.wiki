@@ -2,7 +2,7 @@
 ### Link do Miro: https://miro.com/app/board/uXjVNl_pArU=/?share_link_id=779799978034
 ### Link do Backlog: https://dev.azure.com/10276914/Aqua%202.0
 ### Link da Aplicação: https://aqua20240503143947.azurewebsites.net/
-
+### vÍdeo explicando a implementação, pipeline da esteira e apresentando o funcionamento - 1ª Sprint: https://www.youtube.com/watch?v=lM8xm2ZznHs 
 <ul>
 <li>
 <strong>Enrique Granado Novaes:</strong>
