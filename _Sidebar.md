@@ -10,3 +10,4 @@
 
 ## [**Arquitetura em 4 camadas**](https://github.com/paulohenriquesc28/engenharia_lab/wiki/Arquitetura-em-4-camadas-‐-Aqua) <br>
 
+## [**Resultados dos Testes - TG4**](https://github.com/paulohenriquesc28/engenharia_lab/wiki/Resultados-dos-Testes-‐-TG4) <br>
