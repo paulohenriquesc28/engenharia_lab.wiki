@@ -3,6 +3,7 @@
 ### Link do Backlog: https://dev.azure.com/10276914/Aqua%202.0
 ### Link da Aplicação: https://aqua20240503143947.azurewebsites.net/
 ### Vídeo explicando a implementação, pipeline da esteira e apresentando o funcionamento - 1ª Sprint: https://www.youtube.com/watch?v=lM8xm2ZznHs 
+### Vídeo sobre a TG 4 - 2ª Sprint: https://youtu.be/8JTNcIxhCiE 
 <ul>
 <li>
 <strong>Enrique Granado Novaes:</strong>
